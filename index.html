@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Tell: defensive habits in VALORANT</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the results</a>
+<header>
+  <div class="claim">
+    <p class="brand">Tell</p>
+    <h1>Defensive habits follow the player, not the team</h1>
+    <p id="claim-text" class="lead"></p>
+  </div>
+  <figure id="evidence"></figure>
+</header>
+<p class="caution" role="note"><strong>Read the maps with care.</strong> They show where the player stood when using the
+  ability, not where the device ended up.</p>
+<nav aria-label="Views">
+  <button type="button" data-view="scout">Scout a team</button>
+  <button type="button" data-view="habits">Habits</button>
+  <button type="button" data-view="operator">Operator</button>
+  <button type="button" data-view="cloud9">Cloud9</button>
+  <button type="button" data-view="method">How it was tested</button>
+</nav>
+<main id="main" tabindex="-1">
+  <section id="scout" aria-label="Scout a team" hidden></section>
+  <form id="filters" aria-label="Filters"></form>
+  <div id="summary" role="status"></div>
+  <div id="board">
+    <section id="list" tabindex="-1" aria-label="Results"></section>
+    <section id="detail" aria-label="Selected result"></section>
+  </div>
+  <section id="method" hidden></section>
+</main>
+<footer>
+  <p>Match data provided by GRID, licensed for the Sky's The Limit 2026 hackathon only. Maps are drawn by Tell from player
+    positions.</p>
+  <p>Tell isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved
+    in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered
+    trademarks of Riot Games, Inc.</p>
+</footer>
+<div id="tip" hidden></div>
+<noscript>Tell needs JavaScript to draw the maps.</noscript>
+</body>
+</html>
